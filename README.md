@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi👋 I'M SIDDU KURNALLI
 # 💫 About Me:
 I AM CSBS 1st YEAR STUDENT AT JSS STU
 
