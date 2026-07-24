@@ -1,22 +1,24 @@
-<h1 align="center">Hi 👋, I'm Siddu Kurnalli</h1>
-<h3 align="center">CSBS Student at JSS Science and Technology University | Learning Python | Future Full-Stack Developer</h3>
+   <h1 align="center">Hi 👋, I'm Siddu Kurnalli</h1>
+
+<h3 align="center">
+CSBS Student at JSS Science and Technology University
+</h3>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 1st Year Computer Science and Business Systems (CSBS) Student
+- 🎓 First-Year CSBS Student at JSS Science and Technology University
 - 🌱 Currently learning **Python**
-- 🚀 Next Goals: **C++, DSA & Web Development**
-- 💡 Interested in Software Development and Problem Solving
-- 📫 Reach me on **LinkedIn**
+- 💻 Building beginner Python projects
+- 🎯 Goal: Become a Software Developer
 
 ---
 
-## 🛠️ Languages & Tools
+## 🛠️ Currently Learning
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
 </p>
 
 ---
@@ -24,25 +26,34 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=SIDDU-KURNALLI&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SIDDU-KURNALLI&theme=tokyonight" />
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SIDDU-KURNALLI&layout=compact&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
-### 🚀 Current Focus
+### 🌱 Current Focus
 
-- 🐍 Learning Python
-- 📚 Building Beginner Projects
-- 🎯 Preparing for DSA and Web Development
+- Learning Python
+- Writing clean code
+- Building beginner projects
 
 ---
 
-⭐ *"Consistency beats intensity."*
+⭐ *Consistency over perfection.*                                                <
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,git,github,vscode" />
+</p>
+h1 align="center">Hi 👋, I'm Siddu Kurnalli</h1>
+<h3 align="center">CSBS Student at JSS Science and Technology University | Learning Python | Future Full-Stack Developer</h3>
+
+---
+
